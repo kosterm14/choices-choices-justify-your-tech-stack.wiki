@@ -1,5 +1,7 @@
 ## Mijn Tech stack
-Ik heb ervoor gekozen een techstack van Nuxt/Sanity te gebruiken. Ik heb mijn ervaringen met deze tech stack daarna gedeeld met mijn klasgenoten.
+Ik heb ervoor gekozen een techstack van Nuxt/Sanity te gebruiken. Ik heb mijn ervaringen met deze tech stack daarna gepresenteerd aan mijn klasgenoten.
+
+<img src= "https://github.com/kosterm14/choices-choices-justify-your-tech-stack/assets/61830362/8e6c01f2-8014-4a8c-a1cc-e56edcdaf31b" width= 50%>
 
 ## De presentatie
 <img src= "https://github.com/kosterm14/choices-choices-justify-your-tech-stack/assets/61830362/f7fa8ad0-6416-417d-b0fc-ccd6574c0e9f" width= 50%>
